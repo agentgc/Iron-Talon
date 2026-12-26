@@ -1,5 +1,40 @@
 # Changelog
 
+## 3.0.0 Realism pass
+Built on the v2 code in this repo (commit 927bb47). Flight, enemies, damage, missions, prices, grades and medals are unchanged. Saves carry over, and a v3 save still opens in v2.
+
+### World
+- Sky computed from real light-scattering math for each mission's sun. Haze takes its color from the sky behind it.
+- Clouds are ray-marched ahead of time and relit live. Flying into one whites out the view and shakes the jet.
+- Canyon carved by simulated rain, with baked sun shadows. Ocean has islands, shallows, surf, waves and sun glitter. Night city has thousands of buildings, traffic, a river and a cratered moon. The cloud deck is now real relief.
+- Fixed from v2: stretched city windows, clouds that tilted with the camera.
+
+### Jets
+- New models for all jets: shaped bodies, airfoil wings, intakes, nozzles, weapons, lights. Same spans and hit sizes.
+- Paint with panel lines, rivets, wear, soot and markings. Metal and glass reflect the actual sky. Your jet shadows itself.
+- Afterburner with shock diamonds, wing-tip trails, vapor over the wings in hard turns, contrails up high.
+- The escort transport now looks like a transport.
+
+### Combat effects
+- Fireballs that cool into smoke, sparks, burning debris with smoke trails, a flash that lights your jet.
+- Continuous missile smoke trails instead of puffs.
+
+### Camera and film look
+- Two cockpit views (V key or the round button): full cockpit with working displays, or a clear view with no frame.
+- G meter, dimming edges in long hard turns, buffet, head movement.
+- Bloom, light shafts, lens flare that hides when the sun is covered, heat haze, color grade per mission.
+
+### Sound
+- New Cinematic set: layered engine, burner, cannon, missile, distance-delayed explosions with echo, enemy fly-bys, muffled cockpit, breathing under G. The v2 set is still there as Classic.
+
+### Settings added
+View, G-force effect, Film effects, Sound design.
+
+### Performance and hosting
+- Six quality levels rebuilt for the new graphics. Auto still moves between them, and measures your device again on first run.
+- Start-up check picks a simpler path on devices that cannot do the full one.
+- New `assets/` folder (5 MB), stored for offline play. All made for this game by the code in `tools/`; no outside art.
+
 ## 2.0.0
 Built on the existing index.html (commit f011247). Same jets, prices, upgrades, medals and mission order. Existing saves carry over.
 

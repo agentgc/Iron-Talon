@@ -1,4 +1,4 @@
-# What was wrong in the live version
+# v2 notes: what was wrong in version 1
 Measured by running commit f011247 in Chrome. "Broken" changes how the game plays. "Cosmetic" only changes how it looks.
 
 ## Broken (all fixed)

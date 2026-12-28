@@ -66,24 +66,16 @@ table{margin:8px auto;border-collapse:collapse;font-size:14px}td,th{padding:5px 
 <div id="tip"></div>
 <div id="pad"><button data-k="r">ROLL</button><button data-k="c">FLARE</button><button data-k="x">SPEC</button><button data-k="b">BURN</button><button data-k="m" class="w">MISSILE</button><button data-k="z">BRAKE</button><button data-k="f" class="w">GUN</button></div>
 <div id="top"><button id="vb" aria-label="Change view">◉</button><button id="sb" aria-label="Sound on or off">♪</button><button id="pb" aria-label="Pause">❚❚</button></div>
-<div id="ui"></div><div id="load"><h1>IRON TALON</h1><p id="loadpct" role="status" aria-live="polite">Loading scenery… 0%</p><div id="loadbar" role="progressbar" aria-label="Loading scenery" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="lb"></i></div><p><small>3D jet dogfighting in the browser: missions, free flight and flight school, on touch or keyboard. Graphics quality is automatic by default and lowers detail if your device falls behind; change it in Settings. Progress is saved only in this browser.</small></p></div><div id="toast"></div>
+<div id="ui"></div><div id="load"><h1>IRON TALON</h1><p id="loadpct" role="status" aria-live="polite">Loading scenery… 0% · v3.0.4</p><div id="loadbar" role="progressbar" aria-label="Loading scenery" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="lb"></i></div><p><small>3D jet dogfighting in the browser: missions, free flight and flight school, on touch or keyboard. Graphics quality is automatic by default and lowers detail if your device falls behind; change it in Settings. Progress is saved only in this browser.</small></p></div><div id="toast"></div>
 <div id="fatal"><h2>Can't start 3D graphics</h2><p id="fatalp"></p></div>
 <noscript><div style="position:fixed;inset:0;background:#07131f;color:#e8eef5;z-index:20;text-align:center;padding:18vh 24px"><h1>IRON TALON</h1><p><b>Iron Talon needs JavaScript and WebGL</b> to fly — with JavaScript off, the game cannot start and this summary is all there is.</p><p>It is a 3D jet dogfighting game in the browser: missions, endless mode, free flight and flight school, played with touch controls or keyboard/mouse. Graphics quality adjusts automatically to keep flight smooth, and progress is saved only in your browser.</p></div></noscript>
 <script src="vendor/three.r128.min.js"></script>
 <!-- Only used if the vendor folder was not uploaded. Hash-locked to the same r128 build. -->
 <script>window.THREE||document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha512-dLxUelApnYxpLt6K2iomGngnHO83iUvZytA3YjDUCjT0HDOHKXnVYdf3hU4JjM8uEhxf9nD1/ey98U3t2vZ0qQ==" crossorigin="anonymous"><\/script>')</script>
-<script src="assets-data-1.js"></script>
-<script src="assets-data-2.js"></script>
-<script src="assets-data-3.js"></script>
-<script src="assets-data-4.js"></script>
-<script src="assets-data-5.js"></script>
-<script src="assets-data-6.js"></script>
-<script src="assets-data-7.js"></script>
-<script src="assets-data-8.js"></script>
-<script src="assets-loader.js"></script>
+<!-- Scenery loads as real files from assets/ (no base64 script payload). -->
 <script>
 'use strict';
-const VERSION='3.0.3';
+const VERSION='3.0.4';
 /* ───────── helpers and game data ───────── */
 const $=id=>document.getElementById(id),cv=$('cv'),g=cv.getContext('2d'),ui=$('ui'),R=Math.random,TAU=Math.PI*2,
 cl=(v,a,b)=>Math.max(a,Math.min(b,v)),diffA=(a,b)=>Math.atan2(Math.sin(a-b),Math.cos(a-b)),ease=(k,d)=>1-Math.exp(-k*d);

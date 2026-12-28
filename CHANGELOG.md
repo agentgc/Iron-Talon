@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.3 Ultra-realism pass (local, not pushed)
+- PBR: clearcoat physical paint/canopy/accent on player jets, true normal map from panel relief, capped anisotropy; cockpit, combiner glass and mirrors physical.
+- Sky/clouds: forward-scatter horizon glow, finer cirrus layer, cloud vertical shading (dark bases, lit tops), stronger silver lining.
+- Terrain: GGX-style sun glint + slope AO on land, cloud-sea glint, and your jet's projected shadow on ground/sea/city/cloud deck, fading with height. Height fog/haze unchanged.
+- Post: aspect-correct vignette, split-tone grade (cool shadows, warm highlights), tier-gated sharpening on top of existing ACES/bloom/rays/grain.
+- Performance: shadow map size + PCF-soft follow the auto tier (512/1024/2048); governor also watches p90 hitches, drops two tiers when badly behind, and persists the auto tier. Fly now path unchanged.
+
 ## 3.0.0 Realism pass
 Built on the v2 code in this repo (commit 927bb47). Flight, enemies, damage, missions, prices, grades and medals are unchanged. Saves carry over, and a v3 save still opens in v2.
 

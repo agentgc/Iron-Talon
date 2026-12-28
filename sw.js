@@ -1,7 +1,7 @@
 /* Iron Talon offline copy. Bump V with every release so players get the new files.
    Scenery is real files under assets/, runtime-cached after first load —
    no multi-MB base64 script payload is precached or parsed on boot. */
-const V = 'iron-talon-3.0.4';
+const V = 'iron-talon-3.0.5';
 const FILES = ['./', 'index.html', 'vendor/three.r128.min.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(
   caches.open(V).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())

@@ -1,6 +1,16 @@
 # Changelog
 
-## 3.0.3 Ultra-realism pass (local, not pushed)
+## 3.0.5 Ultra-realism, phone-safe
+- Lighting: sky/ground hemisphere bounce matched to each mission (jet undersides pick up terrain colour); softer shadow radius on the lower tiers.
+- Terrain/water: near-ground micro normal + albedo detail and micro wave detail, upper graphics tiers only (tier 4+/6) — lower tiers and the governor are untouched. Grazing sky sheen on flat land.
+- Sky/clouds: stars twinkle at night; clouds get warm forward-scatter when looking toward the sun.
+- Jets/post: tighter clearcoat and canopy reflections, brighter player paint env response; highlights desaturate gently before ACES so sun and explosions clip like film, not neon.
+- No new render passes, draw calls, textures or downloads. Performance tiers/governor unchanged.
+
+## 3.0.4
+- Scenery ships as real files under `assets/`; the multi-MB base64 script payload is gone, so boot parses far less. Service worker runtime-caches scenery after first load.
+
+## 3.0.3 Ultra-realism pass (shipped in 3.0.4)
 - PBR: clearcoat physical paint/canopy/accent on player jets, true normal map from panel relief, capped anisotropy; cockpit, combiner glass and mirrors physical.
 - Sky/clouds: forward-scatter horizon glow, finer cirrus layer, cloud vertical shading (dark bases, lit tops), stronger silver lining.
 - Terrain: GGX-style sun glint + slope AO on land, cloud-sea glint, and your jet's projected shadow on ground/sea/city/cloud deck, fading with height. Height fog/haze unchanged.
